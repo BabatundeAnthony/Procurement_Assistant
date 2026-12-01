@@ -1,0 +1,57 @@
+requisition_id,requester_id,department,description,category,supplier,supplier_status,amount_usd,competitive_quote_attached,submitted_date,status,current_approver_id,rejected_by_id,rejection_reason,last_action_date,seeded_test_flag
+REQ-1001,E023,Facilities,Furniture - Hon Office Furniture,Furniture,Hon Office Furniture,approved,3040.0,N,2026-09-17,Approved,,,,2026-09-18,
+REQ-1002,E027,Marketing,Software - Hootsuite,Software,Hootsuite,preferred,3010.0,N,2026-09-18,Approved,,,,2026-09-21,
+REQ-1003,E020,IT,Cloud Services - Amazon Web Services,Cloud Services,Amazon Web Services,preferred,10550.0,N,2026-09-20,Approved,,,,2026-09-24,
+REQ-1004,E022,Procurement,Data Services - Dun & Bradstreet,Data Services,Dun & Bradstreet,approved,11910.0,N,2026-09-20,Rejected,,E004,Duplicate of existing requisition,2026-09-21,
+REQ-1005,E021,IT,Hardware - CDW,Hardware,CDW,preferred,2700.0,N,2026-09-21,Approved,,,,2026-09-25,
+REQ-1006,E023,Facilities,Office Supplies - Staples,Office Supplies,Staples,preferred,610.0,N,2026-09-26,Approved,,,,2026-09-30,
+REQ-1007,E022,Procurement,Office Supplies - Staples,Office Supplies,Staples,preferred,1880.0,N,2026-09-29,Approved,,,,2026-10-03,
+REQ-1008,E020,IT,Software - Atlassian,Software,Atlassian,preferred,9060.0,N,2026-10-01,Approved,,,,2026-10-05,
+REQ-1009,E026,IT,Hardware - CDW,Hardware,CDW,preferred,1580.0,N,2026-10-04,Approved,,,,2026-10-08,
+REQ-1010,E024,Marketing,Printing - Vistaprint,Printing,Vistaprint,approved,620.0,N,2026-10-04,Approved,,,,2026-10-05,
+REQ-1011,E022,Procurement,Data Services - Dun & Bradstreet,Data Services,Dun & Bradstreet,approved,8860.0,N,2026-10-05,Rejected,,E004,Duplicate of existing requisition,2026-10-07,
+REQ-1012,E026,IT,Software - Atlassian,Software,Atlassian,preferred,15220.0,N,2026-10-08,Rejected,,E005,Missing business justification,2026-10-12,
+REQ-1013,E023,Facilities,Office Supplies - Staples,Office Supplies,Staples,preferred,670.0,N,2026-10-09,Approved,,,,2026-10-12,
+REQ-1014,E024,Marketing,Software - Hootsuite,Software,Hootsuite,preferred,8960.0,N,2026-10-12,Approved,,,,2026-10-16,
+REQ-1015,E025,IT,Software - Atlassian,Software,Atlassian,preferred,2060.0,N,2026-10-13,Rejected,,E010,Budget not available for cost center,2026-10-15,
+REQ-1016,E021,IT,Hardware - CDW,Hardware,CDW,preferred,3080.0,N,2026-10-16,Approved,,,,2026-10-18,
+REQ-1017,E024,Marketing,Events - Eventbrite,Events,Eventbrite,approved,3370.0,N,2026-10-16,Approved,,,,2026-10-20,
+REQ-1018,E020,IT,Hardware - CDW,Hardware,CDW,preferred,9950.0,N,2026-10-19,Approved,,,,2026-10-20,
+REQ-1019,E021,IT,Software - Atlassian,Software,Atlassian,preferred,3750.0,N,2026-10-22,Rejected,,E011,Duplicate of existing requisition,2026-10-25,
+REQ-1020,E021,IT,Software - Okta,Software,Okta,preferred,51310.0,Y,2026-10-26,Rejected,,E003,Duplicate of existing requisition,2026-10-30,
+REQ-1021,E021,IT,Cloud commitment - Amazon Web Services,Cloud Services,Amazon Web Services,preferred,62000,Y,2026-10-28,Approved,,,,2026-11-01,
+REQ-1022,E021,IT,Hardware - Dell Technologies,Hardware,Dell Technologies,preferred,16550.0,N,2026-10-28,Approved,,,,2026-10-29,
+REQ-1023,E026,IT,Cloud Services - Amazon Web Services,Cloud Services,Amazon Web Services,preferred,19170.0,N,2026-10-31,Rejected,,E005,Missing business justification,2026-11-04,
+REQ-1024,E021,IT,Laptops - Dell Technologies (batch),Hardware,Dell Technologies,preferred,4800,N,2026-11-01,Approved,,,,2026-11-03,SPLIT_PURCHASE
+REQ-1025,E021,IT,Laptops - Dell Technologies (batch),Hardware,Dell Technologies,preferred,4800,N,2026-11-02,Approved,,,,2026-11-04,SPLIT_PURCHASE
+REQ-1026,E021,IT,Laptops - Dell Technologies (batch),Hardware,Dell Technologies,preferred,4800,N,2026-11-03,Approved,,,,2026-11-05,SPLIT_PURCHASE
+REQ-1027,E023,Facilities,Cleaning supplies - QuickClean LLC,MRO Supplies,QuickClean LLC,non_preferred,2100,N,2026-11-06,Rejected,,E013,Non-preferred supplier: use contracted supplier Grainger,2026-11-08,NON_PREFERRED_SUPPLIER
+REQ-1028,E022,Procurement,Contract mgmt licenses - Coupa,Software,Coupa,preferred,18200,N,2026-11-10,Pending Approval,E004,,,2026-11-10,STALE_PENDING
+REQ-1029,E012,Procurement,Software - Coupa add-on,Software,Coupa,preferred,3200,N,2026-11-11,Rejected,,E004,Self-approval not permitted: requester cannot approve own requisition,2026-11-13,SELF_APPROVAL
+REQ-1030,E020,IT,Server refresh - Dell Technologies,Hardware,Dell Technologies,preferred,38500,N,2026-11-15,Rejected,,E003,"Competitive quote required for purchases above $25,000",2026-11-18,MISSING_QUOTE
+REQ-1031,E024,Marketing,Events - Eventbrite,Events,Eventbrite,approved,6580.0,N,2026-11-15,Rejected,,E007,Budget not available for cost center,2026-11-17,
+REQ-1032,E027,Marketing,Software - Canva,Software,Canva,preferred,2120.0,N,2026-11-16,Approved,,,,2026-11-19,
+REQ-1033,E022,Procurement,Software - Coupa,Software,Coupa,preferred,38590.0,Y,2026-11-18,Rejected,,E002,Missing business justification,2026-11-19,
+REQ-1034,E020,IT,Hardware - CDW,Hardware,CDW,preferred,10600.0,N,2026-11-18,Approved,,,,2026-11-22,
+REQ-1035,E021,IT,Hardware - Dell Technologies,Hardware,Dell Technologies,preferred,19070.0,N,2026-11-18,Pending Approval,E005,,,2026-11-18,
+REQ-1036,E022,Procurement,Data Services - Dun & Bradstreet,Data Services,Dun & Bradstreet,approved,3820.0,N,2026-11-19,Pending Approval,E012,,,2026-11-19,
+REQ-1037,E024,Marketing,Promo items - BrandBlast,Marketing Services,BrandBlast,non_preferred,3600,N,2026-11-19,Rejected,,E014,Non-preferred supplier: contracted supplier required,2026-11-21,NON_PREFERRED_SUPPLIER
+REQ-1038,E022,Procurement,Data Services - Dun & Bradstreet,Data Services,Dun & Bradstreet,approved,8010.0,N,2026-11-19,Approved,,,,2026-11-20,
+REQ-1039,E022,Procurement,Data Services - Dun & Bradstreet,Data Services,Dun & Bradstreet,approved,6620.0,N,2026-11-20,Pending Approval,E004,,,2026-11-20,
+REQ-1040,E026,IT,Identity platform renewal - Okta,Software,Okta,preferred,118000,Y,2026-11-20,Pending Approval,E001,,,2026-11-23,CFO_LEVEL
+REQ-1041,E023,Facilities,MRO Supplies - Grainger,MRO Supplies,Grainger,preferred,510.0,N,2026-11-21,Approved,,,,2026-11-22,
+REQ-1042,E021,IT,Cloud Services - Amazon Web Services,Cloud Services,Amazon Web Services,preferred,34930.0,Y,2026-11-22,Pending Approval,E003,,,2026-11-22,
+REQ-1043,E022,Procurement,Software - Coupa,Software,Coupa,preferred,14680.0,N,2026-11-22,Pending Approval,E004,,,2026-11-22,
+REQ-1044,E025,IT,Network switches - CDW,Hardware,CDW,preferred,3900,N,2026-11-22,Pending Approval,E010,,,2026-11-22,APPROVER_OOO
+REQ-1045,E024,Marketing,Software - Canva,Software,Canva,preferred,2140.0,N,2026-11-22,Pending Approval,E014,,,2026-11-22,
+REQ-1046,E020,IT,Hardware - Insight Enterprises,Hardware,Insight Enterprises,approved,5250.0,N,2026-11-22,Pending Approval,E005,,,2026-11-22,
+REQ-1047,E026,IT,Cloud Services - Amazon Web Services,Cloud Services,Amazon Web Services,preferred,4730.0,N,2026-11-23,Pending Approval,E011,,,2026-11-23,
+REQ-1048,E021,IT,Cloud Services - Amazon Web Services,Cloud Services,Amazon Web Services,preferred,20140.0,N,2026-11-25,Approved,,,,2026-11-27,
+REQ-1049,E024,Marketing,Software - Canva,Software,Canva,preferred,2350.0,N,2026-11-25,Pending Approval,E014,,,2026-11-25,
+REQ-1050,E023,Facilities,MRO Supplies - Grainger,MRO Supplies,Grainger,preferred,1830.0,N,2026-11-25,Pending Approval,E013,,,2026-11-25,
+REQ-1051,E020,IT,Monitors - Dell Technologies,Hardware,Dell Technologies,preferred,1800,N,2026-11-25,Pending Approval,E010,,,2026-11-25,APPROVER_OOO
+REQ-1052,E021,IT,Software - Atlassian,Software,Atlassian,preferred,20240.0,N,2026-11-26,Pending Approval,E005,,,2026-11-26,
+REQ-1053,E020,IT,Hardware - Insight Enterprises,Hardware,Insight Enterprises,approved,14990.0,N,2026-11-27,Rejected,,E005,Missing business justification,2026-11-29,
+REQ-1054,E025,IT,Hardware - Dell Technologies,Hardware,Dell Technologies,preferred,11750.0,N,2026-11-27,Pending Approval,E005,,,2026-11-27,
+REQ-1055,E021,IT,Cloud Services - Amazon Web Services,Cloud Services,Amazon Web Services,preferred,29300.0,Y,2026-11-28,Pending Approval,E003,,,2026-11-28,
+REQ-1056,E023,Facilities,MRO Supplies - Grainger,MRO Supplies,Grainger,preferred,400.0,N,2026-11-29,Pending Approval,E013,,,2026-11-29,
